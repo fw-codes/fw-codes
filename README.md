@@ -10,10 +10,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=BCA7FF&center=true&vCenter=true&width=650&lines=Hello%2C+world!+I'm+Faariah+%F0%9F%91%8B;Computer+Engineering+undergrad+at+AMU;Exploring+AI%2C+software%2C+and+embedded+systems;Curious+mind.+Builder+at+heart.+Always+learning." alt="Typing introduction" />
 </a>
 
-<p>
-  <a href="https://github.com/fw-codes"><img src="https://komarev.com/ghpvc/?username=fw-codes&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" alt="Profile views" /></a>
-  <a href="https://github.com/fw-codes?tab=followers"><img src="https://img.shields.io/github/followers/fw-codes?style=for-the-badge&color=ec4899&labelColor=2d1b69" alt="GitHub followers" /></a>
-</p>
 
 </div>
 
@@ -92,17 +88,6 @@ I enjoy moving between software and hardware — from building web experiences a
 
 <img src="https://skillicons.dev/icons?i=pytorch,mongodb,selenium&theme=dark" />
 
-</div>
-
-## 📈 GitHub at a glance
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fw-codes&show_icons=true&hide_border=true&bg_color=0d1117&title_color=bca7ff&icon_color=ec4899&text_color=e6edf3&ring_color=7c3aed" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fw-codes&layout=compact&hide_border=true&bg_color=0d1117&title_color=bca7ff&text_color=e6edf3" alt="Top languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=fw-codes&hide_border=true&background=0D1117&ring=7C3AED&fire=EC4899&currStreakLabel=BCA7FF&sideLabels=BCA7FF&dates=9CA3AF&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" width="75%" />
 </div>
 
 ## 🌷 Beyond the code
