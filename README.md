@@ -1,111 +1,175 @@
-<!-- ╔══════════════════════════════════════════════════════════════╗ -->
-<!--                    F A A R I A H   W A S E E M                 -->
-<!-- ╚══════════════════════════════════════════════════════════════╝ -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2d1b69,45:7c3aed,100:ec4899&height=210&section=header&text=Faariah%20Waseem&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Computer%20Engineering%20%7C%20Building%20things%20that%20move%20and%20think&descAlignY=60&descSize=15&animation=fadeIn" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:110a26,35:2d1b69,72:9e3065,100:ff6eb4&text=FAARIAH%20WASEEM&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=COMPUTER%20ENGINEERING%20%E2%80%A2%20AMU%20%E2%80%A2%20CLASS%20OF%202028&descSize=13&descAlignY=61&animation=twinkling" />
 
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=BCA7FF&center=true&vCenter=true&width=650&lines=Hello%2C+world!+I'm+Faariah+%F0%9F%91%8B;Computer+Engineering+undergrad+at+AMU;Exploring+AI%2C+software%2C+and+embedded+systems;Curious+mind.+Builder+at+heart.+Always+learning." alt="Typing introduction" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2600&pause=750&color=FF6EB4&center=true&vCenter=true&width=760&lines=I+turn+curiosity+into+working+projects.;Software+%2B+AI+%2B+embedded+systems.;Learning+deeply.+Building+boldly.;Currently+exploring+LLM+hallucination+research." alt="Animated introduction" />
 
+<a href="https://fw-codes.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-2d1b69?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/faariah-waseem"><img src="https://img.shields.io/badge/LINKEDIN-9e3065?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:faariahwaseem@gmail.com"><img src="https://img.shields.io/badge/LET'S_TALK-ff6eb4?style=for-the-badge&logo=gmail&logoColor=1a0f3c" /></a>
 
 </div>
 
 ---
 
-## ✨ A little about me
-
-- 🎓 B.Tech in Computer Engineering at Zakir Husain College of Engineering & Technology, AMU
-- 📚 Diploma in Information Technology — Women's Polytechnic, AMU
-- 🧠 Interested in AI/ML, full-stack and desktop apps, computer vision, IoT, and embedded systems
-- 🔭 Currently exploring local LLMs, AI applications, and building useful software
-
-I enjoy moving between software and hardware — from building web experiences and desktop apps to experimenting with AI and embedded systems. I like understanding how things work, connecting ideas across domains, and turning what I learn into projects.
-
-## 🪄 Featured projects
-
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>☁️ <a href="https://github.com/fw-codes/KUMO-Desktop-AI-Companion">Kumo — Desktop AI Companion</a></h3>
-      A tiny, bouncy desktop companion with a local LLM. Drag it, throw it, watch its eyes follow your cursor, and chat with it.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" />
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/Ollama-111111?style=flat-square&logo=ollama&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>📊 <a href="https://github.com/fw-codes/PricePilot">PricePilot — Product Price Scraper</a></h3>
-      Automates product searches with Selenium, filters sponsored listings, and exports product details and clickable links to Excel.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" />
-      <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🚁 <a href="https://github.com/fw-codes/Aerial-Photography-Drone">Aerial Photography Drone</a></h3>
-      A hardware project combining live video streaming, GPS tracking, Bluetooth communication, and microcontroller integration.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" />
-      <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" />
-      <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🍔 <a href="https://fw-bitefusion.vercel.app/h.html">BiteFusion — Food Ordering Website</a></h3>
-      A front-end food ordering experience with cart and wishlist interactions, animations, dropdowns, and coupon features.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-    </td>
-  </tr>
+<tr>
+<td width="58%" valign="top">
+
+### 01 / THE HUMAN BEHIND THE CODE
+
+Hey! I'm **Faariah**, a Computer Engineering undergraduate at **ZHCET, Aligarh Muslim University**.
+
+I like working at the intersection of software and hardware: building web experiences, desktop applications, AI-powered experiments, and embedded systems.
+
+- 🎓 B.Tech Computer Engineering · AMU · 2028
+- 📚 Diploma in Information Technology · Women's Polytechnic, AMU
+- 💼 Full-stack development internship experience at **Sofyrus Technologies**
+- 🔬 Exploring **LLM hallucination detection and mitigation**
+- 🌱 Currently strengthening backend engineering, databases and AI systems
+
+</td>
+<td width="42%" valign="top">
+
+### 02 / CURRENTLY IN MY LAB
+
+**CURRENT FOCUS**
+
+| Area | Status |
+|---|---|
+| Backend engineering | Building |
+| TypeScript | Leveling up |
+| AI / LLM research | Exploring |
+| PostgreSQL | Learning |
+| Agentic systems | Exploring |
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:2d1b69,100:9e3065&height=5&section=header" />
+
+</td>
+</tr>
 </table>
 
-<p align="center">
-  <a href="https://github.com/fw-codes/my-portfolio"><b>🌐 Explore my portfolio repository</b></a>
-  &nbsp; • &nbsp;
-  <a href="https://github.com/fw-codes/E-commerce-Website"><b>🛍️ E-commerce website</b></a>
-</p>
-
-## 🧰 Technologies & tools
+## 03 / THINGS I'VE BUILT
 
 <div align="center">
 
-**Languages**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts,html,css,php,mysql&theme=dark" />
+<a href="https://github.com/fw-codes/KUMO-Desktop-AI-Companion">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:2d1b69,100:9e3065&height=72&text=KUMO&fontSize=27&fontColor=ffffff&fontAlignY=55" />
+</a>
 
-**Development & tools**
+**A local-first desktop AI companion**
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,electron,vite,arduino,git,github,vscode,figma&theme=dark" />
+A floating desktop companion built around a locally running language model. Exploring private, on-device conversational AI with a playful desktop interface.
 
-**Exploring**
+Electron · React · TypeScript · Ollama · Qwen3
 
-<img src="https://skillicons.dev/icons?i=pytorch,mongodb,selenium&theme=dark" />
+<a href="https://github.com/fw-codes/KUMO-Desktop-AI-Companion">↗ Explore repository</a>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/fw-codes/PricePilot">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:9e3065,100:ff6eb4&height=72&text=PRICEPILOT&fontSize=24&fontColor=ffffff&fontAlignY=55" />
+</a>
+
+**Product research automation**
+
+A Python + Selenium tool that collects product details, skips sponsored listings, and exports structured results with clickable links to Excel.
+
+Python · Selenium · Pandas · OpenPyXL
+
+<a href="https://github.com/fw-codes/PricePilot">↗ Explore repository</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/fw-codes/Aerial-Photography-Drone">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:193141,100:2d1b69&height=72&text=AERIAL%20DRONE&fontSize=23&fontColor=ffffff&fontAlignY=55" />
+</a>
+
+**Embedded systems meets aerial imaging**
+
+A drone project integrating Arduino Mega, ESP32-CAM live video, GPS location tracking and Bluetooth communication. Also contributed to an IJIRT research paper on the project.
+
+Arduino · ESP32-CAM · GPS · Bluetooth
+
+<a href="https://github.com/fw-codes/Aerial-Photography-Drone">↗ Explore repository</a>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/fw-codes/E-commerce-Website">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1a6b45,100:39d98a&height=72&text=BITEFUSION&fontSize=25&fontColor=110a26&fontAlignY=55" />
+</a>
+
+**A playful food-ordering frontend**
+
+A diploma project built with core web technologies, featuring product browsing, cart and wishlist interactions, dropdowns, animations and coupon UI.
+
+HTML · CSS · JavaScript
+
+<a href="https://fw-bitefusion.vercel.app/h.html">↗ Visit live project</a> · <a href="https://github.com/fw-codes/E-commerce-Website">Source</a>
+
+</td>
+</tr>
+</table>
 
 </div>
 
-## 🌷 Beyond the code
-
-- I like exploring different areas of technology instead of staying in one lane.
-- I enjoy building things that combine creativity with engineering.
-- I believe curiosity is a pretty good career strategy.
-
-## 💌 Let's connect
+## 04 / MY TOOLKIT
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/faariah-waseem"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:faariahwaseem@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/fw-codes"><img src="https://img.shields.io/badge/GitHub-fw--codes-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+**LANGUAGES**
+<br/>
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts,html,css,php&theme=dark" />
+
+<br/><br/>
+
+**WEB · BACKEND · DATABASES**
+<br/>
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,nextjs,mysql,mongodb,postgres&theme=dark" />
+
+<br/><br/>
+
+**AI · AUTOMATION · EMBEDDED**
+<br/>
+<img src="https://skillicons.dev/icons?i=pytorch,opencv,selenium,arduino,git,github,vscode,figma&theme=dark" />
+
 </div>
 
+## 05 / WHAT I'M EXPLORING NEXT
+
 <div align="center">
-  <br/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,50:7c3aed,100:2d1b69&height=100&section=footer" width="100%" />
-  <i>“Stay curious. Keep building. Make a little magic.”</i> ✨
+
+<img src="https://img.shields.io/badge/01-Backend%20architecture-2d1b69?style=flat-square" />
+<img src="https://img.shields.io/badge/02-PostgreSQL%20%26%20Redis-9e3065?style=flat-square" />
+<img src="https://img.shields.io/badge/03-LLM%20reliability-ff6eb4?style=flat-square" />
+<img src="https://img.shields.io/badge/04-AI%20agents-39d98a?style=flat-square" />
+
+</div>
+
+I enjoy learning by building: understanding a concept, applying it in a real project, testing what breaks, and improving the result. I’m especially interested in reliable AI systems and the engineering that makes software useful beyond a demo.
+
+---
+
+<div align="center">
+
+### 06 / FIND ME AROUND THE INTERNET
+
+<a href="https://fw-codes.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2d1b69?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/faariah-waseem"><img src="https://img.shields.io/badge/LinkedIn-9e3065?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:faariahwaseem@gmail.com"><img src="https://img.shields.io/badge/Email-ff6eb4?style=for-the-badge&logo=gmail&logoColor=1a0f26" /></a>
+
+<br/><br/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:ff6eb4,50:9e3065,100:2d1b69&section=footer" />
+
+<sub>MADE WITH CURIOSITY, COFFEE & A LITTLE BIT OF PIXEL MAGIC ✦</sub>
+
 </div>
